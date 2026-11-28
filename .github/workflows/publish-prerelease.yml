@@ -1,0 +1,13 @@
+# Publishes the branch it runs on as a pre-release to GitHub Packages, for
+# trying unreleased changes in an app. See AGENTS.md.
+name: Publish pre-release
+
+on:
+  workflow_dispatch:
+
+jobs:
+  publish:
+    permissions:
+      contents: read
+      packages: write
+    uses: denkungsart/configuration/.github/workflows/publish-gem-prerelease.yml@master
